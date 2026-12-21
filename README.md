@@ -63,7 +63,6 @@ app.use(express.json());
 (async () => {
   const kp = new keyPair({
     modulusLength: 2048,
-    publicKeyType: 'spki',
     privateKeyType: 'pkcs8',
   }); // optional secretPassphrase argument
 
