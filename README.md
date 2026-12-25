@@ -49,7 +49,7 @@ npm install express-jcrypt
 
 ```javascript
 const express = require('express');
-const { keyPair, JWEBuilder, JWEDecryptor } = require('express-jcrypt');
+const { KeyPair, JWEBuilder, JWEDecryptor } = require('express-jcrypt');
 
 const PORT = process.env.PORT || 3000;
 const HOST = process.env.HOST || '127.0.0.1';
@@ -60,8 +60,7 @@ app.use(express.json());
 
 
 // key generation 
-(async () => {
-  const kp = new keyPair({
+  const kp = new KeyPair({
     modulusLength: 2048,
     privateKeyType: 'pkcs8',
   }); // optional secretPassphrase argument
@@ -98,5 +97,4 @@ app.use(express.json());
   app.listen(PORT, () => {
     console.log(`Server is running on http://${HOST}:${PORT}`);
   });
-})();
 ```
