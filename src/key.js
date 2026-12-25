@@ -7,7 +7,7 @@ const { generateKeyPair } = require('crypto');
  * @property {'pkcs8'} privateKeyType - Private key encoding type
  * @property {string} [secretPassphrase] - Optional passphrase for private key PEM encryption
  */
-class keyPair {
+class KeyPair {
   /**
    * @param {KeyPairOptions} options
    */
